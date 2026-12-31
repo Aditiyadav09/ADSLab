@@ -11,8 +11,7 @@ class Tree
         {
             data = value;
             left = right = nullptr;
-
-        }
+ }
     };
     public:
     Node* Root;
