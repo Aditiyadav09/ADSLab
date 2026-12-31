@@ -16,7 +16,6 @@ class Tree
             left = right = nullptr;
         }
     };
-
 public:
     Node *root;
 
