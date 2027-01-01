@@ -80,7 +80,7 @@ public:
             temp = temp->next;
         } while (temp != front);
 
-        cout << endl;
+    cout << endl;
     }
 };
 
