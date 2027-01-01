@@ -59,7 +59,6 @@ public:
             Node* temp = front;
 
             cout << front->data << " deleted" << endl;
-
             front = front->next;
             rear->next = front;
 
