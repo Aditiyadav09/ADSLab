@@ -36,7 +36,6 @@ public:
         g->right= i;
         Root= f;
     }
-
 int countNodes(Node* ptr)
 {
     if (ptr == nullptr){
