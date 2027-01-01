@@ -45,7 +45,7 @@ return 1 + countNodes(ptr->left) + countNodes(ptr->right);
  }
 };
 int main(){
-    Tree<char> obj;
+  Tree<char> obj;
     if(obj.Root==nullptr)
         cout<<"Tree is empty";
     else {
