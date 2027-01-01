@@ -16,6 +16,7 @@ int main()
     {
         s.push(str[i]);
     }
+    
 
 
 
