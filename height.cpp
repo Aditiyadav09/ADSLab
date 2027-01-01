@@ -12,7 +12,7 @@ class Tree
         Node(type value)
         {
             data = value;
-            left = right = nullptr;
+        left = right = nullptr;
         }
     };
 
