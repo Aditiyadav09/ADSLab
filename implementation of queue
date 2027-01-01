@@ -16,7 +16,6 @@ public:
 Node* front;
 Node* rear;
 
-
 bool isEmpty() {
     return front == NULL;
 }
