@@ -10,7 +10,7 @@ class Tree {
         Node* right;
         Node(type d) {
             this->data = d;
-            this->left = this->right = nullptr;
+        this->left = this->right = nullptr;
         }
 };
 public:
