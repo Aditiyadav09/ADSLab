@@ -15,6 +15,7 @@ class Tree {
 };
 public:
 
+
     Node* Root= nullptr;
     Tree() {
     
