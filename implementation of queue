@@ -73,6 +73,7 @@ void dequeue() {
 int main() {
     front = rear = NULL;
 
+
     if (isEmpty()) {
         cout << "Queue is empty." << endl;
     }
