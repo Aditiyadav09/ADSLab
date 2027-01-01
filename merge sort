@@ -22,6 +22,7 @@ void merge(int arr[], int low, int mid, int high)
 
    
     while (i < n1 && j < n2)
+    
     {
         if (left[i] <= right[j])
         {
