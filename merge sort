@@ -33,6 +33,7 @@ void merge(int arr[], int low, int mid, int high)
         }
         else
         {
+        
             arr[k] = right[j];
             j++;
         }
