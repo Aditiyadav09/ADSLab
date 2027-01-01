@@ -18,7 +18,7 @@ int main()
     }
 
 
-    
+
     bool isPalindrome = true;
     
 
