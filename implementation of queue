@@ -20,7 +20,6 @@ bool isEmpty() {
     return front == NULL;
 }
 
-
 void traverse() {
 
     if (front == NULL) {
