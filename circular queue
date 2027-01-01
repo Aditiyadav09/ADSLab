@@ -62,7 +62,7 @@ public:
             front = front->next;
             rear->next = front;
 
-            delete temp;
+        delete temp;
         }
     }
 
