@@ -16,6 +16,7 @@ class Tree {
 public:
     Node* Root= nullptr;
     Tree() {
+    
         Node* f= new Node('F');
         Node* b= new Node('B');
         Node* g= new Node('G');
