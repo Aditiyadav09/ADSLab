@@ -9,7 +9,7 @@ class Tree {
         Node* left;
         Node* right;
         Node(type d) {
-          this->data = d;
+        this->data = d;
         this->left = this->right = nullptr;
         }
 };
