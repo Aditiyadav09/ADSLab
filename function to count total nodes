@@ -39,7 +39,6 @@ int countNodes(Node* ptr)
 {
  if (ptr == nullptr){
         return 0;}
-
 return 1 + countNodes(ptr->left) + countNodes(ptr->right);
  }
 };
