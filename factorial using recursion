@@ -17,6 +17,5 @@ int main()
     cin >> n;
 
     cout << "Factorial = " << factorial(n);
-
     return 0;
 }
