@@ -31,7 +31,6 @@ int countOneChild(Node* root)
     return count + countOneChild(root->left)
                  + countOneChild(root->right);
 }
-
 int main()
 {
     Node* root = new Node(1);
