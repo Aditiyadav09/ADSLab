@@ -47,7 +47,6 @@ public:
             cout << "Queue is empty" << endl;
             return;
         }
-
         // Only one node
         if (front == rear) {
             cout << front->data << " deleted" << endl;
