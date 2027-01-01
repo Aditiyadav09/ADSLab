@@ -12,6 +12,7 @@ struct Node
         left = right = NULL;
         
     }
+    
 };
 
 int countOneChild(Node* root)
