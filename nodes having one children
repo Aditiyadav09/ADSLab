@@ -17,7 +17,6 @@ struct Node
 int countOneChild(Node* root)
 {
 
-
     if (root == NULL)
         return 0;
 
